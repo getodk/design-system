@@ -424,3 +424,18 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+*storybook.log
+storybook-static
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Node and Storybook
+node_modules/
+storybook-static/
+.DS_Store
+*.log

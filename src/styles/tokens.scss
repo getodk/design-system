@@ -1,0 +1,56 @@
+@import './central-source/variables';
+
+:root {
+  --odk-color-primary: #{$color-primary};
+  --odk-color-primary-hover: #{$color-primary-hover};
+  --odk-color-primary-pressed: #{$color-primary-pressed};
+  --odk-color-primary-subtle: #{$color-primary-subtle};
+  --odk-color-primary-subtle-hover: #{$color-primary-subtle-hover};
+  --odk-color-primary-border: #{$color-primary-border};
+  --odk-color-primary-text: #{$color-primary-text};
+  --odk-color-on-primary: #{$color-on-primary};
+  --odk-color-focus-ring: #{$color-focus-ring};
+
+  --odk-color-bg: #{$color-bg};
+  --odk-color-surface: #{$color-surface};
+  --odk-color-surface-raised: #{$color-surface-raised};
+  --odk-color-surface-secondary: #{$color-surface-secondary};
+  --odk-color-surface-inverse: #{$color-surface-inverse};
+  --odk-color-bg-disabled: #{$color-bg-disabled};
+
+  --odk-color-border: #{$color-border};
+  --odk-color-divider: #{$color-divider};
+  --odk-color-border-input: #{$color-border-input};
+  --odk-color-border-strong: #{$color-border-strong};
+
+  --odk-color-text: #{$color-text-primary};
+  --odk-color-text-secondary: #{$color-text-secondary};
+  --odk-color-text-muted: #{$color-text-muted};
+  --odk-color-text-placeholder: #{$color-text-placeholder};
+  --odk-color-text-disabled: #{$color-text-disabled};
+  --odk-color-text-inverse: #{$color-text-inverse};
+
+  --odk-color-success: #{$color-success};
+  --odk-color-success-text: #{$color-success-text};
+  --odk-color-success-subtle: #{$color-success-subtle};
+  --odk-color-success-border: #{$color-success-border};
+
+  --odk-color-warning: #{$color-warning};
+  --odk-color-warning-hover: #{$color-warning-hover};
+  --odk-color-warning-pressed: #{$color-warning-pressed};
+  --odk-color-warning-text: #{$color-warning-text};
+  --odk-color-warning-subtle: #{$color-warning-subtle};
+  --odk-color-warning-border: #{$color-warning-border};
+
+  --odk-color-danger: #{$color-danger};
+  --odk-color-danger-hover: #{$color-danger-hover};
+  --odk-color-danger-pressed: #{$color-danger-pressed};
+  --odk-color-danger-text: #{$color-danger-text};
+  --odk-color-danger-subtle: #{$color-danger-subtle};
+  --odk-color-danger-border: #{$color-danger-border};
+
+  --odk-color-info: #{$color-info};
+  --odk-color-info-text: #{$color-info-text};
+  --odk-color-info-subtle: #{$color-info-subtle};
+  --odk-color-info-border: #{$color-info-border};
+}
