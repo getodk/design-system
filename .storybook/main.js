@@ -10,7 +10,11 @@ const config = {
     '@storybook/addon-a11y',
     '@storybook/addon-docs'
   ],
-  framework: '@storybook/web-components-vite'
+  framework: '@storybook/web-components-vite',
+  viteFinal: async (config) => {
+    config.base = '/design-system/';
+    return config;
+  }
 };
 
 export default config;

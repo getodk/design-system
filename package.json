@@ -10,14 +10,18 @@
     "type": "git",
     "url": "git+https://github.com/getodk/design-system.git"
   },
-  "keywords": [],
+  "keywords": [
+    "odk",
+    "design-system",
+    "design-tokens"
+  ],
   "author": "",
   "license": "Apache-2.0",
   "bugs": {
     "url": "https://github.com/getodk/design-system/issues"
   },
   "homepage": "https://github.com/getodk/design-system#readme",
-  "description": "",
+  "description": "Shared design tokens and styles for ODK products",
   "devDependencies": {
     "@chromatic-com/storybook": "latest",
     "@storybook/addon-a11y": "^11.0.5",
@@ -33,7 +37,7 @@
     "vite": "^6.4.6",
     "vitest": "^5.1.2"
   },
-"sass": "./src/styles/index.scss",
+  "sass": "./src/styles/index.scss",
   "exports": {
     ".": {
       "sass": "./src/styles/index.scss"
