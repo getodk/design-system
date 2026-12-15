@@ -1,12 +1,12 @@
 
 const samples = [
-  ['Display / 32px', 'var(--odk-font-size-3xl)', 'Page title example'],
-  ['Heading 1 / 24px', 'var(--odk-font-size-2xl)', 'Section heading'],
-  ['Heading 2 / 20px', 'var(--odk-font-size-xl)', 'Subsection heading'],
-  ['Heading 3 / 18px', 'var(--odk-font-size-lg)', 'Smaller heading'],
-  ['Body / 16px', 'var(--odk-font-size-md)', 'The quick brown fox jumps over the lazy dog.'],
-  ['Small / 14px', 'var(--odk-font-size-sm)', 'Supporting text and secondary information.'],
-  ['Caption / 12px', 'var(--odk-font-size-xs)', 'Labels, captions and helper text.'],
+  ['Page heading', '30px', 'h1', 'Page title example'],
+  ['Section heading', '24px', 'h2', 'Section heading'],
+  ['Subsection heading', '20px', 'h3', 'Subsection heading'],
+  ['Body text', '16px', 'p', 'The quick brown fox jumps over the lazy dog.'],
+  ['Button text', '14px', 'button', 'Save changes'],
+  ['Table heading', '12px', 'small', 'TABLE HEADING'],
+  ['Small text', '11px', 'small', 'Supporting information and metadata'],
 ];
 
 export default {
@@ -15,22 +15,17 @@ export default {
 
 export const TypeScale = () => {
   const container = document.createElement('div');
-
   container.innerHTML = `
-    <div style="font-family: var(--odk-font-family-sans); color: var(--odk-color-text); max-width: 850px;">
-      <h1>Typography</h1>
-      <p style="line-height: var(--odk-line-height-normal);">
-        Type scale and text styles used across the ODK design system.
-      </p>
-      ${samples.map(([label, size, sample]) => `
-        <section style="padding: 20px 0; border-bottom: 1px solid var(--odk-color-border);">
-          <div style="font-size: 12px; color: var(--odk-color-text-muted); margin-bottom: 8px;">${label}</div>
-          <div style="font-size: ${size}; line-height: var(--odk-line-height-normal);">${sample}</div>
+    <div style="max-width:850px">
+      <h1>Central typography</h1>
+      <p>Examples of typography values found in Central's application styles.</p>
+      ${samples.map(([label, size, tag, sample]) => `
+        <section style="padding:20px 0;border-bottom:1px solid #ddd">
+          <small style="color:#777">${label} · ${size}</small>
+          <div style="font-size:${size};margin-top:8px">${sample}</div>
         </section>
       `).join('')}
     </div>
   `;
-
   return container;
 };
-
