@@ -31,7 +31,7 @@ jobs:
         with:
           repository: getodk/central-frontend
           ref: v2026.4.0
-          path: central-frontend
+          path: design-system/central-frontend
           fetch-depth: 1
 
       - name: Set up Node.js
