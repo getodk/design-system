@@ -20,27 +20,39 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
+      - name: Check out design-system
         uses: actions/checkout@v6
         with:
+          path: design-system
           fetch-depth: 0
+
+      - name: Check out Central styles
+        uses: actions/checkout@v6
+        with:
+          repository: getodk/central-frontend
+          ref: v2026.4.0
+          path: central-frontend
+          fetch-depth: 1
 
       - name: Set up Node.js
         uses: actions/setup-node@v6
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: design-system/package-lock.json
 
       - name: Install dependencies
+        working-directory: design-system
         run: npm ci
 
       - name: Build Storybook
+        working-directory: design-system
         run: npm run build-storybook
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: storybook-static
+          path: design-system/storybook-static
 
   deploy:
     environment:

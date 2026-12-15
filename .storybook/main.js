@@ -1,3 +1,6 @@
+
+import { resolve } from 'node:path';
+
 /** @type { import('@storybook/web-components-vite').StorybookConfig } */
 const config = {
   stories: [
@@ -13,6 +16,16 @@ const config = {
   framework: '@storybook/web-components-vite',
   viteFinal: async (config) => {
     config.base = '/design-system/';
+
+    config.css ??= {};
+    config.css.preprocessorOptions ??= {};
+    config.css.preprocessorOptions.scss ??= {};
+
+    config.css.preprocessorOptions.scss.loadPaths = [
+      ...(config.css.preprocessorOptions.scss.loadPaths ?? []),
+    resolve(process.cwd(), '..')
+    ];
+
     return config;
   }
 };

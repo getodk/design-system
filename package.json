@@ -39,12 +39,17 @@
   },
   "sass": "./src/styles/index.scss",
   "exports": {
-    ".": {
-      "sass": "./src/styles/index.scss"
-    },
-    "./tokens": {
-      "sass": "./src/styles/tokens-entry.scss",
-      "default": "./src/styles/tokens-entry.scss"
-    }
+  ".": {
+    "sass": "./src/styles/index.scss"
+  },
+  "./tokens": {
+    "sass": "./src/styles/tokens-entry.scss",
+    "default": "./src/styles/tokens-entry.scss"
+  },
+  "./src/styles/tokens-entry.scss": {
+    "sass": "./src/styles/tokens-entry.scss",
+    "default": "./src/styles/tokens-entry.scss"
   }
+}
+ 
 }

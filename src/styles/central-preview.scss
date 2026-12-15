@@ -1,0 +1,8 @@
+/* Central's original application styles, loaded only in Storybook's preview. */
+
+@import '../../central-frontend/apps/central/src/assets/scss/app.scss';
+
+/* Allow Storybook's preview to resize below Central's normal minimum width. */
+body {
+  min-width: 0;
+}
