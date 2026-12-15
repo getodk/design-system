@@ -1,75 +1,121 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
-<head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2575.7">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
-  </style>
-</head>
-<body>
-<p class="p1">&lt;section&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2&gt;Standard table&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;table class="table"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;th&gt;Name&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;th&gt;Status&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;th&gt;Updated&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;tbody&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;&lt;td&gt;Form A&lt;/td&gt;&lt;td&gt;Published&lt;/td&gt;&lt;td&gt;Today&lt;/td&gt;&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;&lt;td&gt;Form B&lt;/td&gt;&lt;td&gt;Draft&lt;/td&gt;&lt;td&gt;Yesterday&lt;/td&gt;&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;&lt;td&gt;Form C&lt;/td&gt;&lt;td&gt;Archived&lt;/td&gt;&lt;td&gt;Last week&lt;/td&gt;&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/tbody&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/table&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2&gt;Row and cell highlighting&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;table class="table"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;&lt;th&gt;Type&lt;/th&gt;&lt;th&gt;Example&lt;/th&gt;&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;tbody&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr class="success"&gt;&lt;td&gt;Success row&lt;/td&gt;&lt;td&gt;Completed&lt;/td&gt;&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr class="info"&gt;&lt;td&gt;Info row&lt;/td&gt;&lt;td&gt;In progress&lt;/td&gt;&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr class="highlight"&gt;&lt;td&gt;Highlight row&lt;/td&gt;&lt;td&gt;Selected&lt;/td&gt;&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;&lt;td class="success"&gt;Success cell&lt;/td&gt;&lt;td&gt;Normal cell&lt;/td&gt;&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;&lt;td class="info"&gt;Info cell&lt;/td&gt;&lt;td&gt;Normal cell&lt;/td&gt;&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;&lt;td class="highlight"&gt;Highlighted cell&lt;/td&gt;&lt;td&gt;Normal cell&lt;/td&gt;&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/tbody&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/table&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2&gt;Loading state&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;table class="table data-loading"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Status&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;tbody&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;&lt;td&gt;Loading form&lt;/td&gt;&lt;td&gt;Loading&lt;/td&gt;&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;&lt;td&gt;Loading submission&lt;/td&gt;&lt;td&gt;Loading&lt;/td&gt;&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/tbody&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/table&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2&gt;Empty table&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;table class="table"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Status&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;tbody&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;&lt;td colspan="2" class="empty-table-message"&gt;No records found.&lt;/td&gt;&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/tbody&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/table&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2&gt;Row numbers&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;table class="table"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Status&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;tbody&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;&lt;td class="row-number"&gt;1&lt;/td&gt;&lt;td&gt;Form A&lt;/td&gt;&lt;td&gt;Published&lt;/td&gt;&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;&lt;td class="row-number"&gt;2&lt;/td&gt;&lt;td&gt;Form B&lt;/td&gt;&lt;td&gt;Draft&lt;/td&gt;&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;tr&gt;&lt;td class="row-number"&gt;3&lt;/td&gt;&lt;td&gt;Form C&lt;/td&gt;&lt;td&gt;Archived&lt;/td&gt;&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/tbody&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/table&gt;</p>
-<p class="p1">&lt;/section&gt;</p>
-</body>
-</html>
+<section>
+
+  <h2>Standard table</h2>
+
+  <table class="table">
+
+    <thead>
+
+      <tr>
+
+        <th>Name</th>
+
+        <th>Status</th>
+
+        <th>Updated</th>
+
+      </tr>
+
+    </thead>
+
+    <tbody>
+
+      <tr><td>Form A</td><td>Published</td><td>Today</td></tr>
+
+      <tr><td>Form B</td><td>Draft</td><td>Yesterday</td></tr>
+
+      <tr><td>Form C</td><td>Archived</td><td>Last week</td></tr>
+
+    </tbody>
+
+  </table>
+
+
+
+
+  <h2>Row and cell highlighting</h2>
+
+  <table class="table">
+
+    <thead>
+
+      <tr><th>Type</th><th>Example</th></tr>
+
+    </thead>
+
+    <tbody>
+
+      <tr class="success"><td>Success row</td><td>Completed</td></tr>
+
+      <tr class="info"><td>Info row</td><td>In progress</td></tr>
+
+      <tr class="highlight"><td>Highlight row</td><td>Selected</td></tr>
+
+      <tr><td class="success">Success cell</td><td>Normal cell</td></tr>
+
+      <tr><td class="info">Info cell</td><td>Normal cell</td></tr>
+
+      <tr><td class="highlight">Highlighted cell</td><td>Normal cell</td></tr>
+
+    </tbody>
+
+  </table>
+
+
+
+
+  <h2>Loading state</h2>
+
+  <table class="table data-loading">
+
+    <thead><tr><th>Name</th><th>Status</th></tr></thead>
+
+    <tbody>
+
+      <tr><td>Loading form</td><td>Loading</td></tr>
+
+      <tr><td>Loading submission</td><td>Loading</td></tr>
+
+    </tbody>
+
+  </table>
+
+
+
+
+  <h2>Empty table</h2>
+
+  <table class="table">
+
+    <thead><tr><th>Name</th><th>Status</th></tr></thead>
+
+    <tbody>
+
+      <tr><td colspan="2" class="empty-table-message">No records found.</td></tr>
+
+    </tbody>
+
+  </table>
+
+
+
+
+  <h2>Row numbers</h2>
+
+  <table class="table">
+
+    <thead><tr><th></th><th>Name</th><th>Status</th></tr></thead>
+
+    <tbody>
+
+      <tr><td class="row-number">1</td><td>Form A</td><td>Published</td></tr>
+
+      <tr><td class="row-number">2</td><td>Form B</td><td>Draft</td></tr>
+
+      <tr><td class="row-number">3</td><td>Form C</td><td>Archived</td></tr>
+
+    </tbody>
+
+  </table>
+
+</section>

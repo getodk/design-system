@@ -1,3 +1,5 @@
+import { html } from 'lit';
+import { unsafeHTML } from 'lit/directives/unsafe-html.js';
 import buttonMarkup from '../../components/button.html?raw';
 
 export default {
@@ -5,5 +7,5 @@ export default {
 };
 
 export const AllVariants = {
-  render: () => buttonMarkup,
+  render: () => html`${unsafeHTML(buttonMarkup)}`,
 };
